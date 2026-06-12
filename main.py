@@ -1,6 +1,7 @@
 def swap_elements(list_strs):
-    list_strs.append(list_strs.pop(0))
-    list_strs.insert(0, list_strs.pop(-2))
+    temp_var = list_strs[0]
+    list_strs[0] = list_strs[-1]
+    list_strs[-1] = temp_var
 
 
 list_str = ["one", "two", "three", "four", "five"]
